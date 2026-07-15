@@ -1,0 +1,33 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environments
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+.venv/
+venv/
+ENV/
+env/
+
+# Logs
+.logs/
+*.log
+
+# Streamlit config
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local cache layers
+scrape_cache.json
+search_cache.json
+
+# Personal preparation notes (local only, never commit)
+VIVA_PREPARATION.md
